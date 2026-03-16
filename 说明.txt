@@ -1,1 +1,2 @@
-这个分支是从esp_at分支的master上创建的
+这个分支是从esp_at分支的master上创建的。
+之前的是默认的master分支，现在尝试触发c2芯片分支。
